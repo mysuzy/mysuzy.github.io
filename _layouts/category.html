@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<section class="wrap category-page">
+  <header class="category-header">
+    <p class="category-kicker">CATEGORY</p>
+    <h1 class="category-title">{{ page.cat_name }}</h1>
+    <p class="category-desc">{{ page.cat_desc }}</p>
+  </header>
+
+  <div class="post-grid">
+    {% for post in site.categories[page.category_key] %}
+      {% include post-card.html post=post %}
+    {% else %}
+      <p class="empty-note">아직 이 카테고리에 글이 없어요.</p>
+    {% endfor %}
+  </div>
+
+  <p class="back-home"><a href="{{ '/' | relative_url }}">← 홈으로 돌아가기</a></p>
+</section>

@@ -1,0 +1,12 @@
+{% assign cat_key = post.categories | first %}{% assign cat_info = site.data.categories[cat_key] %}
+<article class="post-card" data-category="{{ cat_key }}">
+  <a class="post-card-link" href="{{ post.url | relative_url }}">
+    <div class="post-card-meta">
+      <span class="badge badge-{{ cat_key }}">{{ cat_info.name | default: cat_key }}</span>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+    </div>
+    <h2 class="post-card-title">{{ post.title }}</h2>
+    <p class="post-card-excerpt">{{ post.excerpt | strip_html | truncate: 140 }}</p>
+    <span class="read-more">읽어보기 <span aria-hidden="true">→</span></span>
+  </a>
+</article>

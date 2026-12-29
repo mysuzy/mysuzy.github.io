@@ -1,0 +1,16 @@
+<a class="skip-link" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="site-title" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} 홈">
+      <span class="site-mark" aria-hidden="true">K</span>
+      <span class="site-name">{{ site.title }}</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a href="{{ '/' | relative_url }}">홈</a>
+      {% for cat in site.data.categories %}
+      <a href="{{ '/category/' | append: cat[0] | append: '/' | relative_url }}">{{ cat[1].name }}</a>
+      {% endfor %}
+      <a href="{{ '/about/' | relative_url }}">소개</a>
+    </nav>
+  </div>
+</header>

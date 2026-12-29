@@ -1,0 +1,47 @@
+# ── 사이트 기본 정보 ────────────────────────────────────────────────
+title: "Keira's Deep Notes"
+description: "경제·정치·사회 원문 인사이트, 토플 데일리 랩, 그리고 깊이 있는 생각의 기록"
+url: "https://mysuzy.github.io"
+baseurl: ""
+lang: ko
+timezone: Asia/Seoul
+author: Keira
+
+# ── 주소 구조 ──────────────────────────────────────────────────────
+permalink: /:categories/:year/:month/:day/:title/
+
+# ── 마크다운 / 하이라이트 ──────────────────────────────────────────
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# ── GitHub Pages 기본 화이트리스트 플러그인 ────────────────────────
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+
+feed:
+  posts_limit: 20
+
+# ── 기본 레이아웃 ──────────────────────────────────────────────────
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+
+# ── 제외 파일 ──────────────────────────────────────────────────────
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor

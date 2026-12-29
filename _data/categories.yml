@@ -1,0 +1,9 @@
+nyt:
+  name: "📰 NYT Daily"
+  description: "뉴욕타임스의 경제·정치·사회 핫이슈를 원문 발췌와 함께 읽고, 시사·투자 인사이트로 연결합니다."
+toefl:
+  name: "📚 TOEFL Lab"
+  description: "매일의 토플 3문제(Reading · Vocabulary · Writing/Speaking)와 정답·해설, 고득점 표현을 쌓아갑니다."
+notes:
+  name: "✍️ Deep Notes"
+  description: "경제·투자·삶에 대한 깊이 있는 생각의 기록."

@@ -1,0 +1,57 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrap">
+    <p class="hero-kicker">ECONOMY · POLITICS · SOCIETY · ENGLISH</p>
+    <h1 class="hero-title">{{ site.title }}</h1>
+    <p class="hero-desc">{{ site.description }}</p>
+  </div>
+</section>
+
+<section class="wrap home-section">
+  <div class="filter-bar" role="group" aria-label="카테고리 필터">
+    <button class="filter-btn is-active" type="button" data-filter="all">전체</button>
+    {% for cat in site.data.categories %}
+    <button class="filter-btn" type="button" data-filter="{{ cat[0] }}">{{ cat[1].name }}</button>
+    {% endfor %}
+  </div>
+
+  <div class="post-grid" id="post-grid">
+    {% for post in site.posts %}
+      {% include post-card.html post=post %}
+    {% endfor %}
+  </div>
+  <p class="empty-note" id="empty-note" hidden>아직 이 카테고리의 글이 없어요.</p>
+</section>
+
+<script>
+(function () {
+  var buttons = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.post-card');
+  var empty = document.getElementById('empty-note');
+  if (!buttons.length || !cards.length) return;
+
+  function apply(cat) {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var match = (cat === 'all' || card.getAttribute('data-category') === cat);
+      card.hidden = !match;
+      if (match) shown += 1;
+    });
+    if (empty) empty.hidden = shown !== 0;
+    buttons.forEach(function (btn) {
+      var active = btn.getAttribute('data-filter') === cat;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      apply(btn.getAttribute('data-filter'));
+    });
+  });
+  apply('all');
+})();
+</script>

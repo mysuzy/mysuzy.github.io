@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{% assign cat_key = page.categories | first %}{% assign cat_info = site.data.categories[cat_key] %}
+<article class="post">
+  <header class="post-header wrap-narrow">
+    <div class="post-meta">
+      <a class="badge badge-{{ cat_key }}" href="{{ '/category/' | append: cat_key | append: '/' | relative_url }}">{{ cat_info.name | default: cat_key }}</a>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %m월 %d일" }}</time>
+    </div>
+    <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.description %}<p class="post-subtitle">{{ page.description }}</p>{% endif %}
+    {% if page.tags and page.tags.size > 0 %}
+    <div class="post-tags">
+      {% for tag in page.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}
+    </div>
+    {% endif %}
+  </header>
+
+  <div class="post-content wrap-narrow">
+    {{ content }}
+  </div>
+
+  <footer class="post-footer wrap-narrow">
+    <nav class="post-nav" aria-label="이전 글과 다음 글">
+      {% if page.previous.url %}
+      <a class="post-nav-link prev" href="{{ page.previous.url | relative_url }}">
+        <span class="post-nav-label">← 이전 글</span>
+        <span class="post-nav-title">{{ page.previous.title }}</span>
+      </a>
+      {% endif %}
+      {% if page.next.url %}
+      <a class="post-nav-link next" href="{{ page.next.url | relative_url }}">
+        <span class="post-nav-label">다음 글 →</span>
+        <span class="post-nav-title">{{ page.next.title }}</span>
+      </a>
+      {% endif %}
+    </nav>
+    <p class="back-home"><a href="{{ '/' | relative_url }}">← 모든 글 보기</a></p>
+  </footer>
+</article>
