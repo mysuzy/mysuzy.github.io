@@ -1,6 +1,7 @@
 /* ============================================================
    Deep Notes — style.css
-   외부 테마/폰트 CDN 의존성 없이 시스템 폰트만으로 동작
+   제목·헤드라인: Pretendard (jsDelivr CDN, head.html에서 로드)
+   본문·기타: 시스템 산세리프 폴백
    ============================================================ */
 
 :root {
@@ -29,6 +30,8 @@
 
   --font-sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
     "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+  --font-display: "Pretendard", -apple-system, BlinkMacSystemFont, "Noto Sans KR",
+    "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
   --font-serif: Georgia, "Times New Roman", "AppleMyungjo", "Batang", "Nanum Myeongjo", serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 
@@ -140,10 +143,10 @@ a:hover {
   align-items: center;
   gap: 10px;
   color: var(--ink);
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.18rem;
   font-weight: 700;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.025em;
 }
 
 .site-title:hover {
@@ -160,8 +163,9 @@ a:hover {
   border-radius: 9px;
   background: var(--accent);
   color: #faf8f4;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.05rem;
+  font-weight: 700;
   line-height: 1;
 }
 
@@ -205,10 +209,11 @@ a:hover {
 
 .hero-title {
   margin: 0;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
   line-height: 1.2;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
 
 .hero-desc {
@@ -306,10 +311,11 @@ a:hover {
 
 .post-card-title {
   margin: 0;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.24rem;
+  font-weight: 700;
   line-height: 1.42;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.025em;
   color: var(--ink);
 }
 
@@ -406,10 +412,11 @@ a.badge:hover {
 
 .post-title {
   margin: 0;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(1.7rem, 4vw, 2.35rem);
+  font-weight: 700;
   line-height: 1.32;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
 
 .post-subtitle {
@@ -433,8 +440,9 @@ a.badge:hover {
 .post-content h3,
 .post-content h4 {
   color: var(--ink);
-  font-family: var(--font-serif);
-  letter-spacing: -0.01em;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.025em;
   line-height: 1.4;
 }
 
@@ -453,7 +461,6 @@ a.badge:hover {
 .post-content h4 {
   margin: 1.6em 0 0.45em;
   font-size: 1.02rem;
-  font-family: var(--font-sans);
   font-weight: 700;
 }
 
@@ -617,9 +624,11 @@ a.badge:hover {
 }
 
 .post-nav-title {
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 0.98rem;
+  font-weight: 600;
   line-height: 1.45;
+  letter-spacing: -0.025em;
 }
 
 .back-home {
@@ -649,10 +658,11 @@ a.badge:hover {
 .category-title,
 .page-title {
   margin: 0;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: clamp(1.75rem, 4vw, 2.3rem);
+  font-weight: 700;
   line-height: 1.3;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
 
 .category-desc,
@@ -679,16 +689,20 @@ a.badge:hover {
 
 .not-found-code {
   margin: 0;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 4.2rem;
+  font-weight: 700;
   line-height: 1;
+  letter-spacing: -0.025em;
   color: var(--accent);
 }
 
 .not-found h1 {
   margin: 14px 0 8px;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
 }
 
 .not-found p {
@@ -725,9 +739,10 @@ a.badge:hover {
 
 .footer-title {
   margin: 0;
-  font-family: var(--font-serif);
+  font-family: var(--font-display);
   font-size: 1.05rem;
   font-weight: 700;
+  letter-spacing: -0.025em;
   color: var(--ink);
 }
 
