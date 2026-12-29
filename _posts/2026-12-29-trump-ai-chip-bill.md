@@ -4,7 +4,7 @@ title: "Trump Says He Will Not Sign A.I. Chip Bill"
 date: 2026-12-29 08:30:00 +0900
 categories: [nyt]
 description: "미 의회가 만장일치로 통과시킨 대중국 AI 칩 수출통제 강화 법안을 두고, 트럼프 대통령이 서명은 하지 않겠다고 밝혔다. 거부권도 쓰지 않아 2027년 1월 2일 자동 발효될 예정이다."
-excerpt: "트럼프 대통령이 대중국 AI 칩 수출통제 강화 법안에 서명하지 않겠다고 밝혔다. 다만 거부권은 행사하지 않아 내년 1월 2일 자동으로 발효된다."
+excerpt: "트럼프 대통령이 대중국 AI 칩 수출통제 강화 법안에 서명하지 않겠다고 밝혔다. 다만 거부권은 행사하지 않아 2027년 1월 2일 자동으로 발효된다."
 tags: [NYT, AI반도체, 수출통제, 미중관계]
 source_url: "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
 ---
