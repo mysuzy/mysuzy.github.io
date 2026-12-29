@@ -1,4 +1,4 @@
-# Keira's Deep Notes
+# Deep Notes
 
 `https://mysuzy.github.io` — Jekyll + GitHub Pages로 운영되는 개인 블로그.
 
