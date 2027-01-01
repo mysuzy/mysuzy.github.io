@@ -6,11 +6,20 @@ categories: [notes]
 description: "백만수무강 영상 정리. 코딩→프롬프트→멀티 AI 관리로 바뀐 정답의 사다리와 한국은행·케냐·BCG 실험 3건이 가리키는 AI 시대 인간 역량의 위치."
 excerpt: "AI가 아래 칸을 가져갈 때마다 인간의 답은 위 칸으로 올라간다. 2년간 세 번 바뀐 사다리와 현장 실험 3건의 수치로, 끝까지 남는 몫이 방향·안목·검증이라는 결론을 정리했다."
 tags: [AI, 멀티에이전트, 생산성, 커리어, 검증]
-image: "/assets/images/ai-era-human-moat-ladder.png"
 source_url: "https://youtu.be/76js2AphU5g"
 ---
 
-![AI 시대 인간 역량 이동 사다리 도식]({{ "/assets/images/ai-era-human-moat-ladder.png" | relative_url }})
+```text
+[사람의 몫 · 최종 병목]
+  방향 (무엇을 왜?) · 안목 (고르기) · 검증 (오답 차단)
+  + 손과 몸으로 하는 일
+          ▲
+  3단  멀티 AI 관리   ← 검토·관리 비중 22% (2배+)
+          ▲
+  2단  프롬프트       ← 단일 AI 활용 (정답 이동 중)
+          ▲
+  1단  코딩           ← 실행 영역 (AI 흡수)
+```
 
 원천 영상: 백만수무강 — 「결국 돈은 이걸 가진 사람이 다 가져갑니다」 (2026-11-12 · 14분 17초 · 조회 306만 회) https://youtu.be/76js2AphU5g
 
